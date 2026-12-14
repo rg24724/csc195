@@ -1,0 +1,116 @@
+{
+  "milestone": 6,
+  "data_build": "ADS-v1.0",
+  "partition_sha256": "b4e6068d21c3a43ec40d558e0e2f470d27b1b790176cd984f73d36392cb2a5f6",
+  "seed": 195,
+  "methods": {
+    "B0": "no change",
+    "B2": "sector benchmark",
+    "M1": "ridge: sector+region",
+    "M2": "ridge: + size + flags"
+  },
+  "alpha_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "dev_cv": {
+    "B0": {
+      "cells": 936.0,
+      "MAE": 0.1973,
+      "MedAE": 0.1235,
+      "RMSE": 0.3051,
+      "bias": 0.0072,
+      "jobs_wMAE": 0.127
+    },
+    "B2": {
+      "cells": 936.0,
+      "MAE": 0.1992,
+      "MedAE": 0.1267,
+      "RMSE": 0.3022,
+      "bias": -0.0188,
+      "jobs_wMAE": 0.1247
+    },
+    "M1": {
+      "cells": 936.0,
+      "MAE": 0.1951,
+      "MedAE": 0.123,
+      "RMSE": 0.3007,
+      "bias": -0.0001,
+      "jobs_wMAE": 0.1305
+    },
+    "M2": {
+      "cells": 936.0,
+      "MAE": 0.1954,
+      "MedAE": 0.1238,
+      "RMSE": 0.3006,
+      "bias": -0.0003,
+      "jobs_wMAE": 0.1298
+    }
+  },
+  "decisions": {
+    "M1": {
+      "gain_vs_ref": 0.0021,
+      "diff_CI": [
+        -0.0046,
+        0.0003
+      ],
+      "region_change": {
+        "Northern Virginia": -0.0017,
+        "Rest of state": -0.0022
+      },
+      "meets_boundary": false,
+      "practically_equivalent": true
+    },
+    "M2": {
+      "gain_vs_ref": 0.0019,
+      "diff_CI": [
+        -0.0044,
+        0.0006
+      ],
+      "region_change": {
+        "Northern Virginia": -0.0019,
+        "Rest of state": -0.0019
+      },
+      "meets_boundary": false,
+      "practically_equivalent": true
+    }
+  },
+  "selected": "B0",
+  "holdout_evaluated_once": true,
+  "holdout": {
+    "B0": {
+      "cells": 197.0,
+      "MAE": 0.2117,
+      "MedAE": 0.1598,
+      "RMSE": 0.2999,
+      "bias": -0.0412,
+      "jobs_wMAE": 0.1538
+    },
+    "B2": {
+      "cells": 197.0,
+      "MAE": 0.216,
+      "MedAE": 0.1461,
+      "RMSE": 0.314,
+      "bias": -0.0691,
+      "jobs_wMAE": 0.1397
+    },
+    "M1": {
+      "cells": 197.0,
+      "MAE": 0.2121,
+      "MedAE": 0.1515,
+      "RMSE": 0.3039,
+      "bias": -0.0522,
+      "jobs_wMAE": 0.1407
+    },
+    "M2": {
+      "cells": 197.0,
+      "MAE": 0.2122,
+      "MedAE": 0.1478,
+      "RMSE": 0.3045,
+      "bias": -0.0541,
+      "jobs_wMAE": 0.1383
+    }
+  }
+}

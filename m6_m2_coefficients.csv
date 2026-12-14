@@ -1,0 +1,25 @@
+,0
+intercept,0.0097
+sector:11,-0.0778
+sector:21,-0.1139
+sector:22,-0.0162
+sector:23,0.0707
+sector:31-33,-0.0726
+sector:42,-0.0511
+sector:44-45,-0.0166
+sector:48-49,0.179
+sector:51,-0.0766
+sector:52,-0.0424
+sector:53,-0.0095
+sector:54,0.0831
+sector:55,0.0153
+sector:56,-0.0988
+sector:61,0.055
+sector:62,0.0794
+sector:71,0.1192
+sector:72,0.0014
+sector:81,-0.0274
+region:Northern Virginia,0.0139
+log10 jobs 2019 (std),-0.005
+office_sector_flag,-0.036
+naics_break_flag,-0.0613

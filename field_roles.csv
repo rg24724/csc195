@@ -1,0 +1,16 @@
+field,role,note
+area_fips,identifier / location,key
+area_title,label,output labels only; not shown next to unusual values
+industry_code,identifier / grouping,key
+sector,grouping label,standardised in T5
+year,time,key
+region,grouping,derived T6
+annual_avg_emplvl,focal measure,missing when suppressed
+total_annual_wages,focal measure (pay rebuild),
+avg_annual_pay,focal measure,
+annual_avg_estabs_count,context / audit,small-cell flag
+"disclosure_code, suppressed",audit,quality flag
+"small_cell, naics_break_flag, office_sector_flag",audit / caution flags,derived T6
+"emp_change_E, emp_pct_change_E, recovery_ratio_E, recovered_E",outcome features (SQ1),A2
+pay_pct_change_E,outcome feature (SQ2),A2
+"matched_E, rankable_E",inclusion rules,A2

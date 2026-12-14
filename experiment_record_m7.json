@@ -1,0 +1,107 @@
+{
+  "milestone": 7,
+  "data_build": "ADS-v1.0",
+  "partition_sha256": "b4e6068d21c3a43ec40d558e0e2f470d27b1b790176cd984f73d36392cb2a5f6",
+  "seed": 195,
+  "analyses": [
+    "comparison matrix",
+    "unassigned-jobs sensitivity",
+    "threshold 50/200",
+    "pay (SQ2) with composition check",
+    "bias review"
+  ],
+  "runs": [
+    {
+      "run": "R0 base (as M6)",
+      "cells": 936,
+      "localities": 105,
+      "NoVA_localities": 7,
+      "B0_MAE": 0.1973,
+      "B2_MAE": 0.1992,
+      "M1_MAE": 0.1951,
+      "M1_gain": 0.0021,
+      "M1_gain_CI": [
+        -0.0003,
+        0.0046
+      ],
+      "M1_meets_boundary": false,
+      "region_coef": 0.009,
+      "region_CI": [
+        -0.0703,
+        0.0749
+      ],
+      "region_CI_excludes_0": false,
+      "note": ""
+    },
+    {
+      "run": "R1 without office sectors",
+      "cells": 787,
+      "localities": 104,
+      "NoVA_localities": 7,
+      "B0_MAE": 0.1922,
+      "B2_MAE": 0.1959,
+      "M1_MAE": 0.1899,
+      "M1_gain": 0.0023,
+      "M1_gain_CI": [
+        0.0002,
+        0.0045
+      ],
+      "M1_meets_boundary": false,
+      "region_coef": 0.0005,
+      "region_CI": [
+        -0.0334,
+        0.0319
+      ],
+      "region_CI_excludes_0": false,
+      "note": "sectors 51, 52, 54 removed"
+    },
+    {
+      "run": "R2 threshold 50",
+      "cells": 1043,
+      "localities": 105,
+      "NoVA_localities": 7,
+      "B0_MAE": 0.2076,
+      "B2_MAE": 0.2096,
+      "M1_MAE": 0.2055,
+      "M1_gain": 0.0021,
+      "M1_gain_CI": [
+        -0.0012,
+        0.0055
+      ],
+      "M1_meets_boundary": false,
+      "region_coef": -0.0084,
+      "region_CI": [
+        -0.1015,
+        0.0687
+      ],
+      "region_CI_excludes_0": false,
+      "note": "base jobs >= 50"
+    },
+    {
+      "run": "R2 threshold 200",
+      "cells": 775,
+      "localities": 98,
+      "NoVA_localities": 7,
+      "B0_MAE": 0.1711,
+      "B2_MAE": 0.1716,
+      "M1_MAE": 0.169,
+      "M1_gain": 0.0021,
+      "M1_gain_CI": [
+        -0.0024,
+        0.0065
+      ],
+      "M1_meets_boundary": false,
+      "region_coef": -0.0062,
+      "region_CI": [
+        -0.076,
+        0.0654
+      ],
+      "region_CI_excludes_0": false,
+      "note": "base jobs >= 200"
+    }
+  ],
+  "decision_rule": "reverse if region CI excludes 0 in >= 2 sensitivity runs or M1 meets 0.010 boundary in any",
+  "reverse_selection": false,
+  "holdout_used_in_m7": false,
+  "holdout_reported_from": "experiment_record_m6.json"
+}

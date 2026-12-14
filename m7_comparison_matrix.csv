@@ -1,0 +1,9 @@
+,B0,B2,M1
+dev MAE (936 cells),0.197,0.199,0.195
+dev bias,0.007,-0.019,-0.0
+dev job-weighted MAE,0.127,0.125,0.131
+fold-to-fold SD of MAE,0.016,0.015,0.016
+"holdout MAE (saved, M6)",0.2117,0.216,0.2121
+fitted parameters,0,19,21
+needs tuning,no,no,penalty (4 values)
+explainable as,jobs unchanged since 2019,same as sector elsewhere,sector + region shift

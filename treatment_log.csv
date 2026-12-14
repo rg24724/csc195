@@ -1,0 +1,7 @@
+step,rows_before,rows_after,change,note
+T1 filter to private sector-level localities,865921,17805,-848116,
+T2 exclude industry 99,17805,16874,-931,(99 rows removed: 931)
+T3 keep 12 fields,16874,16874,0,43 -> 12 fields
+T4 recode suppressed 0 -> missing; types,16874,16874,0,"(5,023 cells now missing)"
+T5 standard sector labels,16874,16874,0,
+T6 add region and flags,16874,16874,0,

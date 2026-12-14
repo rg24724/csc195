@@ -1,0 +1,77 @@
+{
+  "milestone": 5,
+  "data_build": "ADS-v1.0",
+  "a1_sha256": "de661d9747b2927b1576a79a3d37f56a04e4bf24844b7bcf896dc321edaeb9fa",
+  "seed": 195,
+  "end_year": "2025",
+  "sensitivity_end_year": "2024",
+  "target": "ln(jobs_E / jobs_2019), rankable cells",
+  "eligible_cells": {
+    "all pairs": 2462,
+    "not matched": 1056,
+    "matched, base < 100": 273,
+    "eligible": 1133
+  },
+  "partition": {
+    "unit": "locality (area_fips)",
+    "stratified_by": "region",
+    "holdout_frac": 0.2,
+    "folds": 5,
+    "holdout_localities": 27,
+    "holdout_cells": 197,
+    "dev_localities": 105,
+    "dev_cells": 936,
+    "partition_sha256": "b4e6068d21c3a43ec40d558e0e2f470d27b1b790176cd984f73d36392cb2a5f6"
+  },
+  "baselines": {
+    "B0": "y_hat = 0",
+    "B1": "training median of y",
+    "B2": "ln(sum jobs_E / sum jobs_2019) by sector, training folds only"
+  },
+  "primary_measure": "MAE (log points), unweighted, out-of-fold on development localities",
+  "results_dev_cv": {
+    "B0": {
+      "cells": 936.0,
+      "MAE": 0.1973,
+      "MedAE": 0.1235,
+      "RMSE": 0.3051,
+      "bias": 0.0072,
+      "jobs_wMAE": 0.127
+    },
+    "B1": {
+      "cells": 936.0,
+      "MAE": 0.197,
+      "MedAE": 0.1238,
+      "RMSE": 0.3051,
+      "bias": -0.0048,
+      "jobs_wMAE": 0.1277
+    },
+    "B2": {
+      "cells": 936.0,
+      "MAE": 0.1992,
+      "MedAE": 0.1267,
+      "RMSE": 0.3022,
+      "bias": -0.0188,
+      "jobs_wMAE": 0.1247
+    }
+  },
+  "bootstrap_ci_MAE": {
+    "B0": [
+      0.1836,
+      0.2123
+    ],
+    "B1": [
+      0.1835,
+      0.212
+    ],
+    "B2": [
+      0.1861,
+      0.2139
+    ],
+    "B2-B0": [
+      -0.0052,
+      0.0089
+    ]
+  },
+  "holdout_evaluated": false
+}

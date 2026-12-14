@@ -1,0 +1,36 @@
+region,sector,localities,j0,j1,w0,w1,job_chg,pay_chg
+Northern Virginia,Accommodation and food services,8,107389.0,106133.0,2781158471.0,3647934277.0,-1.2,32.7
+Northern Virginia,Administrative and support and waste management and remediation services,8,79416.0,79098.0,4709936447.0,6265450494.0,-0.4,33.6
+Northern Virginia,"Arts, entertainment, and recreation",8,20000.0,21513.0,748827818.0,1213358611.0,7.6,50.6
+Northern Virginia,Construction,7,62585.0,73709.0,4521551344.0,7156837245.0,17.8,34.4
+Northern Virginia,Educational services,8,23185.0,23256.0,1186491934.0,1364747985.0,0.3,14.7
+Northern Virginia,Finance and insurance,8,41729.0,38251.0,5683374065.0,6962297441.0,-8.3,33.6
+Northern Virginia,Health care and social assistance,8,114382.0,144875.0,6653410229.0,10947701266.0,26.7,29.9
+Northern Virginia,Information,4,28980.0,30903.0,4024779328.0,5692689816.0,6.6,32.6
+Northern Virginia,Management of companies and enterprises,6,26908.0,35617.0,4787297412.0,8137056816.0,32.4,28.4
+Northern Virginia,Manufacturing,3,15499.0,15421.0,1360959978.0,1453059139.0,-0.5,7.3
+Northern Virginia,Other services (except public administration),9,54640.0,51648.0,3410920251.0,4078245776.0,-5.5,26.5
+Northern Virginia,"Professional, scientific, and technical services",8,261488.0,259952.0,32601795893.0,41496503090.0,-0.6,28.0
+Northern Virginia,Real estate and rental and leasing,8,19704.0,20740.0,1476245477.0,2082503036.0,5.3,34.0
+Northern Virginia,Retail trade,9,115393.0,107645.0,4341915264.0,5139133850.0,-6.7,26.9
+Northern Virginia,Transportation and warehousing,5,35989.0,41171.0,2135969052.0,3395008544.0,14.4,38.9
+Northern Virginia,Utilities,3,2080.0,2184.0,329870994.0,402191768.0,5.0,16.1
+Northern Virginia,Wholesale trade,6,19240.0,17314.0,2491807286.0,2772531028.0,-10.0,23.6
+Rest of state,Accommodation and food services,84,223685.0,219214.0,4049425157.0,5721313922.0,-2.0,44.2
+Rest of state,Administrative and support and waste management and remediation services,68,129378.0,119967.0,4683767734.0,6200654664.0,-7.3,42.8
+Rest of state,"Agriculture, forestry, fishing and hunting",8,2583.0,2406.0,94989514.0,114655703.0,-6.9,29.6
+Rest of state,"Arts, entertainment, and recreation",50,32367.0,41275.0,675160943.0,1108454152.0,27.5,28.7
+Rest of state,Construction,71,102164.0,113726.0,5533202553.0,8518667155.0,11.3,38.3
+Rest of state,Educational services,38,32933.0,33799.0,1360755140.0,1723158383.0,2.6,23.4
+Rest of state,Finance and insurance,73,76036.0,65619.0,6095997866.0,7635744235.0,-13.7,45.1
+Rest of state,Health care and social assistance,53,277703.0,299930.0,14316696884.0,20111307480.0,8.0,30.1
+Rest of state,Information,20,13685.0,10869.0,843056544.0,932310632.0,-20.6,39.2
+Rest of state,Management of companies and enterprises,34,43893.0,42627.0,4539491446.0,5564329433.0,-2.9,26.2
+Rest of state,Manufacturing,92,188333.0,181777.0,10934978542.0,13687938278.0,-3.5,29.7
+Rest of state,Other services (except public administration),95,80220.0,77825.0,2685783479.0,3793493645.0,-3.0,45.6
+Rest of state,"Professional, scientific, and technical services",64,127954.0,139815.0,10091386365.0,14430137449.0,9.3,30.9
+Rest of state,Real estate and rental and leasing,46,31035.0,34796.0,1555655657.0,2556467185.0,12.1,46.6
+Rest of state,Retail trade,118,286223.0,276449.0,8028084385.0,10315000752.0,-3.4,33.0
+Rest of state,Transportation and warehousing,47,70665.0,101439.0,3517812518.0,5593344525.0,43.5,10.8
+Rest of state,Utilities,6,1813.0,1709.0,195300898.0,214966525.0,-5.7,16.8
+Rest of state,Wholesale trade,45,41744.0,40534.0,2753401206.0,3429299209.0,-2.9,28.3

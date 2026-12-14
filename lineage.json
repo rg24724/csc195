@@ -1,0 +1,33 @@
+{
+  "build_id": "ADS-v1.0",
+  "built": "2026-12-14",
+  "source": "BLS QCEW NAICS-based annual averages, CSVs By Area, 2019-2025, Virginia files",
+  "raw_manifest": "raw_manifest.csv (945 files, SHA-256 verified)",
+  "steps": [
+    "T1 filter to private sector-level localities",
+    "T2 exclude industry 99",
+    "T3 keep 12 fields",
+    "T4 recode suppressed 0 -> missing; types",
+    "T5 standard sector labels",
+    "T6 add region and flags"
+  ],
+  "outputs": {
+    "A1": [
+      16874,
+      15
+    ],
+    "A2": [
+      2462,
+      54
+    ],
+    "A3": [
+      76,
+      16
+    ],
+    "A4": [
+      57,
+      10
+    ]
+  },
+  "a1_sha256": "de661d9747b2927b1576a79a3d37f56a04e4bf24844b7bcf896dc321edaeb9fa"
+}

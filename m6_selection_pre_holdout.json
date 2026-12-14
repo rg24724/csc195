@@ -1,0 +1,5 @@
+{
+  "selected": "B0",
+  "reason": "no candidate met the boundary; keep the reference B0; candidates kept for interpretation only",
+  "decided_before_holdout": true
+}

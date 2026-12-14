@@ -1,0 +1,7 @@
+{
+  "F1": "Line chart. Both regions dropped about 6% in 2020 and were back above their 2019 level by 2023; by 2025 Northern Virginia was 3.7% above 2019 and the rest of the state 2.3% above.",
+  "F2": "Dot chart of 19 sectors by recovery ratio for each region. Transportation, arts and construction grew most; finance, information and wholesale/retail were below 2019 in at least one region. Agriculture and mining are hidden for Northern Virginia.",
+  "F3": "Stacked bars: for each sector, the share of statewide jobs in published locality cells, suppressed cells and the unassigned bucket. Finance has about 19% unassigned, information 16%, professional services 12%.",
+  "F4": "Interval chart of the region effect in four runs. Every estimate is within 0.01 of zero and every 95% interval includes zero, ranging up to about plus or minus 0.10.",
+  "F5": "Grouped bars of median nominal pay change. Rest of state: 38% where jobs fell, 35% where flat, 34% where jobs grew. Northern Virginia: 27%, 29% and 30%."
+}
