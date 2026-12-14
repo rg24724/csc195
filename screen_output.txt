@@ -1,0 +1,48 @@
+2019: 135 CSV files found
+2020: 135 CSV files found
+2021: 135 CSV files found
+2022: 135 CSV files found
+2023: 135 CSV files found
+2024: 135 CSV files found
+2025: 135 CSV files found
+
+All files combined: 865,921 rows, 44 columns
+Expected fields missing: none
+Virginia locality rows: 829,181
+Private, NAICS-sector rows (own_code 5, agglvl 74): 17,805
+Distinct localities: 133 (Northern Virginia: 9 of 9)
+Distinct sectors: 20
+Duplicate locality-sector-year keys: 0
+
+Share of locality-sector cells marked not disclosed (N), by year:
+  2019: 26.8%
+  2020: 27.4%
+  2021: 27.5%
+  2022: 27.4%
+  2023: 28.7%
+  2024: 31.5%
+  2025: 38.7%
+
+Suppressed share by region and year:
+region   NoVA   Rest
+year                
+2019    0.129  0.278
+2020    0.112  0.285
+2021    0.095  0.288
+2022    0.083  0.288
+2023    0.107  0.300
+2024    0.129  0.329
+2025    0.212  0.399
+annual_avg_emplvl: non-numeric 0, zero 5297, zero and suppressed 5294
+avg_annual_pay: non-numeric 0, zero 5295, zero and suppressed 5294
+
+Share of private employment covered by published sector cells:
+region   NoVA   Rest
+year                
+2019    0.993  0.932
+2020    0.995  0.926
+2021    0.995  0.937
+2022    0.996  0.939
+2023    0.994  0.940
+2024    0.994  0.933
+2025    0.980  0.895
